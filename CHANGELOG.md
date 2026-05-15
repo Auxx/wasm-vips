@@ -6,7 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [v0.0.18] - TBD
 
-Uses libvips v8.18.2, compiled with Emscripten v5.0.7.
+Uses libvips v8.19.0, compiled with Emscripten v5.0.7.
+
+### Added
+
+- Update methods/enums for libvips 8.19.
 
 ### Fixed
 
