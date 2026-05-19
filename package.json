@@ -47,6 +47,7 @@
   ],
   "scripts": {
     "build": "docker build -t wasm-vips . && docker run -it --rm -v $(pwd):/src wasm-vips ./build.sh",
+    "build:on-windows": "docker build -t wasm-vips . && docker run -it --rm -v %cd%:/src wasm-vips ./build.sh",
     "test": "npm run test:lint && npm run test:node",
     "test:lint": "semistandard",
     "test:node": "npm --prefix test/unit test",
